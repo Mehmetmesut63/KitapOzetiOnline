@@ -1,0 +1,33 @@
+﻿<footer class="site-footer mt-5">
+    <div class="container">
+        <div class="row g-3">
+            <div class="col-12 col-md-4">
+                <div class="fw-bold mb-1">KitapÖzeti.online</div>
+                <small class="text-muted">Kısa sürede çok şey öğren.</small>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="fw-semibold mb-1">Bağlantılar</div>
+                <ul class="list-unstyled m-0">
+                    <li><a asp-controller="Home" asp-action="About">Hakkımızda</a></li>
+                    <li><a asp-controller="Home" asp-action="Contact">İletişim</a></li>
+                    <li><a asp-controller="Books" asp-action="Index">Tüm Kitaplar</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="fw-semibold mb-1">Yasal</div>
+                <ul class="list-unstyled m-0">
+                    <li><a asp-controller="Home" asp-action="Privacy">Gizlilik</a></li>
+                    <li><a href="#">Kullanım Koşulları</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="d-flex justify-content-between align-items-center pt-3">
+            <small class="text-muted">© @DateTime.Now.Year KitapÖzeti.online</small>
+            <div class="d-flex gap-3">
+                <a aria-label="Twitter" href="#"><i class="bi bi-twitter"></i></a>
+                <a aria-label="Instagram" href="#"><i class="bi bi-instagram"></i></a>
+                <a aria-label="Github" href="#"><i class="bi bi-github"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>

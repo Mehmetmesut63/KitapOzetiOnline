@@ -1,0 +1,44 @@
+﻿@model KitapOzetiOnline.Models.Book
+
+<div class="card book-card h-100 shadow-sm">
+    <div class="book-cover">
+        @if (!string.IsNullOrWhiteSpace(Model.CoverUrl))
+        {
+            <img class="book-cover-img" src="@Model.CoverUrl" alt="@Model.Title kapak" />
+        }
+        else
+        {
+            <div class="book-cover-fake">
+                <div class="band"></div>
+                <div class="inner p-3">
+                    <div class="t">@Model.Title</div>
+                    <div class="a text-muted">@Model.Author</div>
+                </div>
+            </div>
+        }
+    </div>
+
+    <div class="card-body">
+        @if (!string.IsNullOrWhiteSpace(Model.Category))
+        {
+            <span class="badge rounded-pill bg-secondary-subtle text-secondary-emphasis mb-2">@Model.Category</span>
+        }
+
+        <h5 class="card-title mb-1">
+            <a asp-controller="Books" asp-action="Details" asp-route-id="@Model.Id" class="stretched-link text-decoration-none">
+                @Model.Title
+            </a>
+        </h5>
+        <p class="text-muted mb-2">@Model.Author</p>
+
+        @if (!string.IsNullOrWhiteSpace(Model.Summary))
+        {
+            <p class="card-text book-summary">@Model.Summary</p>
+        }
+    </div>
+
+    <div class="card-footer bg-white border-0 pt-0 pb-3">
+        <a class="btn btn-outline-primary btn-sm"
+           asp-controller="Books" asp-action="Details" asp-route-id="@Model.Id">Detay</a>
+    </div>
+</div>

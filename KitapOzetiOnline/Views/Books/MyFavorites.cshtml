@@ -1,0 +1,21 @@
+﻿@model IEnumerable<KitapOzetiOnline.Models.Book>
+
+<div class="container my-3">
+    <h2 class="mb-3">Favorilerim</h2>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info">Henüz favorin yok.</div>
+    }
+    else
+    {
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-3">
+            @foreach (var b in Model)
+            {
+                <div class="col">
+                    @await Html.PartialAsync("~/Views/Shared/_BookCard.cshtml", b)
+                </div>
+            }
+        </div>
+    }
+</div>

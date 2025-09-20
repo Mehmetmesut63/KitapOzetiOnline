@@ -1,0 +1,122 @@
+﻿@{
+    ViewData["Title"] = "Gizlilik";
+}
+
+<div class="container my-4">
+    <h1 class="fw-bold mb-3">Gizlilik Politikası</h1>
+    <p class="text-muted mb-4">
+        Bu sayfa, KitapÖzetiOnline’ı kullanırken hangi verileri nasıl işlediğimizi açıklar.
+        Amacımız, şeffaf ve güvenli bir deneyim sunmaktır. Sorularınız için aşağıdaki
+        <a asp-controller="Home" asp-action="Contact">iletişim</a> kanallarından ulaşabilirsiniz.
+    </p>
+
+    <div class="row g-4">
+        <div class="col-12 col-lg-10">
+
+            <section class="mb-4">
+                <h5 class="fw-semibold">1) Topladığımız Bilgiler</h5>
+                <ul class="small text-body-secondary mb-0">
+                    <li>
+                        <strong>Hesap Bilgileri:</strong> Google ile giriş yaparsanız ad/soyad ve e-posta adresiniz
+                        Google hesabınızdan yalnızca kimlik doğrulama amacıyla alınır. Şifreleriniz bizim tarafımızdan tutulmaz.
+                    </li>
+                    <li>
+                        <strong>Favoriler ve Kullanım:</strong> Kaydettiğiniz/favorilediğiniz kitaplar, temel kullanım istatistikleri
+                        ve arama sorguları (toplam/anonim) siteyi geliştirmek için kullanılabilir.
+                    </li>
+                    <li>
+                        <strong>Günlük Kayıtları:</strong> Sunucu loglarında IP, tarayıcı bilgisi ve zaman damgası gibi teknik veriler
+                        güvenlik ve hata ayıklama amacıyla kısa süreli saklanır.
+                    </li>
+                </ul>
+            </section>
+
+            <section class="mb-4">
+                <h5 class="fw-semibold">2) Çerezler (Cookies)</h5>
+                <ul class="small text-body-secondary mb-0">
+                    <li><strong>Oturum Çerezleri:</strong> Giriş durumunuzu korumak için zorunludur.</li>
+                    <li><strong>Tercih Çerezleri:</strong> Görünüm/filtre gibi tercihlerinizi hatırlayabilir.</li>
+                    <li>
+                        <strong>Analitik Çerezleri:</strong> Varsayılan olarak 3. taraf takip çerezleri kullanmıyoruz.
+                        Analitik eklenmesi halinde bu politika güncellenecektir.
+                    </li>
+                </ul>
+                <p class="small text-body-secondary mt-2 mb-0">
+                    Çerezleri tarayıcınızın ayarlarından yönetebilir veya silebilirsiniz. Zorunlu çerezler
+                    kapatıldığında bazı özellikler çalışmayabilir.
+                </p>
+            </section>
+
+            <section class="mb-4">
+                <h5 class="fw-semibold">3) Üçüncü Taraf Hizmetler</h5>
+                <ul class="small text-body-secondary mb-0">
+                    <li>
+                        <strong>Google Oturum Açma (OAuth):</strong> Yalnızca kimlik doğrulama için kullanılır.
+                        İzin vermediğiniz hiçbir bilgiye erişmeyiz.
+                    </li>
+                    <li>
+                        <strong>CDN/Barındırma:</strong> Bootstrap ve ikonlar gibi statik dosyalar CDN üzerinden yüklendiğinde,
+                        ilgili sağlayıcılar standart erişim logları tutabilir.
+                    </li>
+                </ul>
+            </section>
+
+            <section class="mb-4">
+                <h5 class="fw-semibold">4) Veri Güvenliği</h5>
+                <p class="small text-body-secondary mb-0">
+                    İletişim HTTPS üzerinden şifrelenir. Hesaplar ASP.NET Identity ile yönetilir; parolalar (parola tabanlı
+                    kayıt varsa) endüstri standartlarına uygun şekilde karma (hash) yöntemiyle saklanır. Erişimler
+                    yetki/rol modeline göre sınırlandırılır.
+                </p>
+            </section>
+
+            <section class="mb-4">
+                <h5 class="fw-semibold">5) Saklama Süreleri</h5>
+                <ul class="small text-body-secondary mb-0">
+                    <li>Oturum ve tercih çerezleri: tarayıcı ayarlarınıza göre veya makul bir süre sonunda sonlanır.</li>
+                    <li>Sunucu logları: güvenlik ve hata ayıklama amacıyla sınırlı süre tutulur, ardından silinir/anonimleştirilir.</li>
+                    <li>Hesap verileri: hesabınızı sildiğinizde makul süre içinde kalıcı olarak kaldırılır.</li>
+                </ul>
+            </section>
+
+            <section class="mb-4">
+                <h5 class="fw-semibold">6) Haklarınız</h5>
+                <p class="small text-body-secondary mb-1">
+                    KVKK ve ilgili mevzuat kapsamında; verilerinize erişme, düzeltme, silme, işlemeyi kısıtlama,
+                    taşınabilirlik ve itiraz haklarına sahipsiniz.
+                </p>
+                <ul class="small text-body-secondary mb-0">
+                    <li>Hesabımı sil / verilerimi temizle talebi için <a href="mailto:mesutkurt914@gmail.com">mesutkurt914@gmail.com</a> adresine yazabilirsiniz.</li>
+                    <li>Yanıt süremiz, başvurunun niteliğine göre en kısa sürede ve mevzuat sınırları içinde olacaktır.</li>
+                </ul>
+            </section>
+
+            <section class="mb-4">
+                <h5 class="fw-semibold">7) 18 Yaş Altı</h5>
+                <p class="small text-body-secondary mb-0">
+                    Hizmet, 18 yaş altındaki bireylere yönelik değildir. Yanlışlıkla bir veri toplandığını düşünüyorsanız
+                    lütfen bizimle iletişime geçin; gerekli silme işlemlerini gerçekleştiririz.
+                </p>
+            </section>
+
+            <section class="mb-4">
+                <h5 class="fw-semibold">8) İletişim</h5>
+                <ul class="small text-body-secondary mb-0">
+                    <li><strong>E-posta:</strong> <a href="mailto:mesutkurt914@gmail.com">mesutkurt914@gmail.com</a></li>
+                    <li><strong>Instagram:</strong> <a href="https://instagram.com/mehmetmesutkrt" target="_blank" rel="noopener">mehmetmesutkrt</a></li>
+                    <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/mehmet-mesut-kurt-275775251/" target="_blank" rel="noopener">Mehmet Mesut Kurt</a></li>
+                </ul>
+            </section>
+
+            <section class="mb-2">
+                <h5 class="fw-semibold">9) Değişiklikler</h5>
+                <p class="small text-body-secondary mb-0">
+                    Bu politika zaman zaman güncellenebilir. Önemli değişikliklerde sitede duyuru yaparız.
+                    Güncel sürüm her zaman bu sayfada yer alır.
+                </p>
+            </section>
+
+            <p class="small text-muted mt-3">Son güncelleme: @DateTime.Now.ToString("dd.MM.yyyy")</p>
+        </div>
+    </div>
+</div>

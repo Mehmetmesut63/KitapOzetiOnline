@@ -1,0 +1,88 @@
+﻿@model KitapOzetiOnline.Models.BooksIndexViewModel
+@{
+    ViewData["Title"] = "Kitaplar";
+    var page = Model.Page;
+    var pageSize = Model.PageSize;
+    var total = Model.Total;
+    var totalPages = (int)Math.Ceiling((decimal)total / Math.Max(1, pageSize));
+}
+
+<div class="container my-4">
+    <div class="d-flex align-items-center justify-content-between mb-2">
+        <h2 class="fw-bold m-0">Kitaplar</h2>
+        <span class="text-muted small">@total kitap</span>
+    </div>
+
+    <!-- Kategori chip barı -->
+    <div class="cat-bar mb-3">
+        <div class="cat-scroll">
+            <a class="cat-chip @(string.IsNullOrEmpty(Model.SelectedCategory) ? "active" : null)"
+               asp-action="Index" asp-route-q="@Model.Query" asp-route-cat="">
+                <i class="bi bi-grid-fill me-1"></i> Tümü
+                <span class="count">@Model.Total</span>
+            </a>
+
+            @foreach (dynamic c in Model.Categories)
+            {
+                string cat = c.Category;
+                int count = c.Count;
+                <a class="cat-chip @(cat == Model.SelectedCategory ? "active" : null)"
+                   asp-action="Index" asp-route-q="@Model.Query" asp-route-cat="@cat">
+                    @cat
+                    <span class="count">@count</span>
+                </a>
+            }
+        </div>
+    </div>
+
+    <!-- 4'lü grid -->
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 gx-4 gy-5 mt-2">
+        @foreach (var b in Model.Books)
+        {
+            <div class="col">
+                @await Html.PartialAsync("~/Views/Shared/_BookCard.cshtml", b)
+            </div>
+        }
+    </div>
+
+    <!-- Sayfalama -->
+    @if (totalPages > 1)
+    {
+        <nav class="mt-4" aria-label="Sayfalama">
+            <ul class="pagination justify-content-center flex-wrap gap-2">
+                <li class="page-item @(page <= 1 ? "disabled" : null)">
+                    <a class="page-link"
+                       asp-action="Index"
+                       asp-route-q="@Model.Query"
+                       asp-route-cat="@Model.SelectedCategory"
+                       asp-route-page="@(page - 1)">
+                        Önceki
+                    </a>
+                </li>
+
+                @for (var i = 1; i <= totalPages; i++)
+                {
+                    <li class="page-item @(i == page ? "active" : null)">
+                        <a class="page-link"
+                           asp-action="Index"
+                           asp-route-q="@Model.Query"
+                           asp-route-cat="@Model.SelectedCategory"
+                           asp-route-page="@i">
+                            @i
+                        </a>
+                    </li>
+                }
+
+                <li class="page-item @(page >= totalPages ? "disabled" : null)">
+                    <a class="page-link"
+                       asp-action="Index"
+                       asp-route-q="@Model.Query"
+                       asp-route-cat="@Model.SelectedCategory"
+                       asp-route-page="@(page + 1)">
+                        Sonraki
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    }
+</div>

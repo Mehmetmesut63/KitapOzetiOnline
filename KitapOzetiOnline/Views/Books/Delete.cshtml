@@ -1,0 +1,13 @@
+﻿@model KitapOzetiOnline.Models.Book
+@{
+    ViewData["Title"] = "Sil";
+}
+<h3 class="mb-3">Bu kitabı silmek istiyor musunuz?</h3>
+
+<div class="mb-3"><strong>@Model.Title</strong> — @Model.Author (@Model.PublishedYear)</div>
+
+<form asp-action="Delete">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Sil</button>
+    <a asp-action="Index" class="btn btn-outline-secondary">Vazgeç</a>
+</form>

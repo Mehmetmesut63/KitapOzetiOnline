@@ -1,0 +1,27 @@
+﻿@using Microsoft.AspNetCore.Identity
+@inject SignInManager<IdentityUser> SignInManager
+@inject UserManager<IdentityUser> UserManager
+
+<ul class="navbar-nav ms-auto">
+    @if (SignInManager.IsSignedIn(User))
+    {
+        <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown">
+                @User.Identity?.Name
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end">
+                <li><a class="dropdown-item" asp-controller="Auth" asp-action="Profile">Profilim</a></li>
+                <li>
+                    <form asp-controller="Auth" asp-action="Logout" method="post" class="px-3 py-1">
+                        <button type="submit" class="btn btn-link p-0">Çıkış</button>
+                    </form>
+                </li>
+            </ul>
+        </li>
+    }
+    else
+    {
+        <li class="nav-item"><a class="nav-link" asp-controller="Auth" asp-action="Login">Giriş Yap</a></li>
+        <li class="nav-item"><a class="nav-link" asp-controller="Auth" asp-action="Register">Üye Ol</a></li>
+    }
+</ul>

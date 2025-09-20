@@ -1,0 +1,501 @@
+[
+  {
+    "Title": "1984",
+    "Author": "George Orwell",
+    "Category": "Distopya",
+    "PublishedYear": 1949,
+    "Rating": 4.8,
+    "Summary": "Totaliter devletin dili ve tarihi yeniden yazarak hakikati silmesini anlatan bir distopya. Winston, küçük bir isyanın bile bireyin iç dünyasında nasıl fırtına kopardığını keşfeder. Gözetim, korku ve itaat alışkanlığa dönüşürken, sevgi bile sistem tarafından araçsallaştırılır."
+  },
+  {
+    "Title": "Hayvan Çiftliği",
+    "Author": "George Orwell",
+    "Category": "Distopya",
+    "PublishedYear": 1945,
+    "Rating": 4.6,
+    "Summary": "Bir çiftlikteki hayvanların isyanı, kısa sürede yeni bir tiranlığa evrilir. Gücün yozlaştırıcı etkisi, sloganların gerçekliğin yerini alış hızında görünür. Masal tadındaki anlatı, tüm ideolojilere aynayı tutar."
+  },
+  {
+    "Title": "Cesur Yeni Dünya",
+    "Author": "Aldous Huxley",
+    "Category": "Distopya",
+    "PublishedYear": 1932,
+    "Rating": 4.5,
+    "Summary": "Mutluluğun ilaçla, arzuların üretimle, insanın ise kalıpla yönetildiği bir düzen. Konfor ve hazın, özgürlüğün yerine geçirildiğinde insanlığın hangi değerlerini yitirdiğini sorgular. Kader, şartlandırmanın gölgesinde anlamını kaybeder."
+  },
+  {
+    "Title": "Fahrenheit 451",
+    "Author": "Ray Bradbury",
+    "Category": "Distopya",
+    "PublishedYear": 1953,
+    "Rating": 4.5,
+    "Summary": "Kitapların yakıldığı bir dünyada itfaiyeci Montag’ın uyanışı. Sorgulamayı ve hayal kurmayı öğreten metinlerin ortadan kaldırılması, toplumun düşünsel kuraklığına yol açar. Bilginin kıvılcımı, en beklenmedik yerde yeniden yanar."
+  },
+  {
+    "Title": "Damızlık Kızın Öyküsü",
+    "Author": "Margaret Atwood",
+    "Category": "Distopya",
+    "PublishedYear": 1985,
+    "Rating": 4.4,
+    "Summary": "Teokratik bir rejimde kadınların bedenleri devletin mülküne çevrilir. Offred, hatıralarıyla kimliğini korumaya çalışırken küçük dayanışmaların nasıl direnişe dönüştüğünü gösterir. Dilin ve adlandırmanın gücü romanın her satırında hissedilir."
+  },
+
+  {
+    "Title": "Suç ve Ceza",
+    "Author": "Fyodor Dostoyevski",
+    "Category": "Klasik",
+    "PublishedYear": 1866,
+    "Rating": 4.8,
+    "Summary": "Raskolnikov’un ideolojik cinayeti, teoriden vicdan azabına uzanan bir iç hesaplaşmaya dönüşür. Suçun gerekçesi zekâda başlar, cezası ise ruhun derinliklerinde tamamlanır. Merhamet ve itiraf, insanı insan yapan son köprülerdir."
+  },
+  {
+    "Title": "Anna Karenina",
+    "Author": "Lev Tolstoy",
+    "Category": "Klasik",
+    "PublishedYear": 1877,
+    "Rating": 4.7,
+    "Summary": "Aşk, itibar ve toplum arasına sıkışan bir kadının trajedisi. Tolstoy, paralel yaşamlar ve kırsal-kent karşıtlığı üzerinden insanın anlam arayışını işler. Mutluluk, samimiyet ve emekle kurulan sessiz bir evde saklıdır."
+  },
+  {
+    "Title": "Savaş ve Barış",
+    "Author": "Lev Tolstoy",
+    "Category": "Klasik",
+    "PublishedYear": 1869,
+    "Rating": 4.7,
+    "Summary": "Napolyon savaşları fonunda bireysel kaderler ile tarihsel zorunluluklar çarpışır. Aşk, kayıp ve büyüme hikâyeleri bir ırmak gibi birbirine kavuşur. Tolstoy, savaşın gürültüsünde bile hayatın küçük iyiliklerinin yankılandığını gösterir."
+  },
+  {
+    "Title": "Karamazov Kardeşler",
+    "Author": "Fyodor Dostoyevski",
+    "Category": "Klasik",
+    "PublishedYear": 1880,
+    "Rating": 4.8,
+    "Summary": "İnanç, özgürlük ve sorumluluk üçgeninde bir aile dramı. Her kardeş insan ruhunun ayrı bir yüzünü temsil eder; şehvet, akıl ve saflık birbirini sınar. Tanrı ve ahlak üzerine sorular, olayların gidişatını belirler."
+  },
+  {
+    "Title": "Sefiller",
+    "Author": "Victor Hugo",
+    "Category": "Klasik",
+    "PublishedYear": 1862,
+    "Rating": 4.6,
+    "Summary": "Jean Valjean’ın kefaret ve şefkatle yeniden doğuşu. Adalet ile merhametin kesişmediği bir toplumda, bireysel iyilik bir meşale olur. İnsan ruhunun karanlık sokaklarında umut, en inatçı misafirdir."
+  },
+  {
+    "Title": "Don Kişot",
+    "Author": "Miguel de Cervantes",
+    "Category": "Klasik",
+    "PublishedYear": 1605,
+    "Rating": 4.5,
+    "Summary": "Hayalin gerçekliğe çarptığında kırılmadığını, biçim değiştirdiğini anlatan bir yolculuk. Don Kişot ve Sancho, dünyaya bakmanın iki tamamlayıcı yoludur. Kahramanlık, çoğu kez kalbin ısrarından ibarettir."
+  },
+  {
+    "Title": "Muhteşem Gatsby",
+    "Author": "F. Scott Fitzgerald",
+    "Category": "Klasik",
+    "PublishedYear": 1925,
+    "Rating": 4.4,
+    "Summary": "Işıltılı partilerin ardındaki boşluk ve ulaşılmaz bir hayalin bedeli. Amerikan rüyası, anılara tutunan bir adamın ellerinde cam gibi çatlar. Aşk, bazen sadece geçmişi parlatan bir aynadır."
+  },
+  {
+    "Title": "Bülbülü Öldürmek",
+    "Author": "Harper Lee",
+    "Category": "Klasik",
+    "PublishedYear": 1960,
+    "Rating": 4.6,
+    "Summary": "Çocuk gözünden adalet, önyargı ve cesaret. Atticus Finch, doğru olanı yapmanın bazen yalnızlıkla ödüllendirildiğini öğretir. Masumiyet, toplumsal gürültüde en zor duyulan sestir."
+  },
+  {
+    "Title": "Moby-Dick",
+    "Author": "Herman Melville",
+    "Category": "Klasik",
+    "PublishedYear": 1851,
+    "Rating": 4.3,
+    "Summary": "Takıntının insanı ve mürettebatı sürüklediği uçurum. Beyaz balina, doğanın değil insanın içindeki boşluğun sembolüne dönüşür. Anlatı denizi, felsefi derinliklerle kabarır."
+  },
+  {
+    "Title": "Çavdar Tarlasındaki Çocuklar",
+    "Author": "J. D. Salinger",
+    "Category": "Klasik",
+    "PublishedYear": 1951,
+    "Rating": 4.2,
+    "Summary": "Holden’ın modern dünyanın yapmacıklığına isyanı. Büyümek istemeyen kalbin kırılgan itirafları, yabancılaşmanın haritasını çizer. Masumiyeti koruma arzusu, en saf kahramanlık biçimi olur."
+  },
+  {
+    "Title": "Yüzyıllık Yalnızlık",
+    "Author": "Gabriel García Márquez",
+    "Category": "Klasik",
+    "PublishedYear": 1967,
+    "Rating": 4.7,
+    "Summary": "Macondo’da zaman dairesel, kader kalıtımsaldır. Aşk ve yalnızlık, büyülü gerçekçiliğin ince tülünde giriftleşir. Ailenin hafızası, bir ulusun rüyasıdır."
+  },
+  {
+    "Title": "Yabancı",
+    "Author": "Albert Camus",
+    "Category": "Felsefe",
+    "PublishedYear": 1942,
+    "Rating": 4.3,
+    "Summary": "Meursault’nun kayıtsızlığı, toplumun beklediği duygulara açılmış bir davadır. Absürdün tam ortasında hakikat, basit cümlelerin tenhalığında belirir. Anlam, bazen sadece güneşin altında gözleri kısmaktır."
+  },
+  {
+    "Title": "Böyle Buyurdu Zerdüşt",
+    "Author": "Friedrich Nietzsche",
+    "Category": "Felsefe",
+    "PublishedYear": 1883,
+    "Rating": 4.2,
+    "Summary": "Değerlerin yeniden değerlendirilmesi çağrısı. Üstinsan düşüncesi, alışkanlıkların uyuşturduğu ruhu silker. Metin, aforizmalarla okuru düşünmenin sorumluluğuna davet eder."
+  },
+  {
+    "Title": "Devlet",
+    "Author": "Platon",
+    "Category": "Felsefe",
+    "PublishedYear": -380,
+    "Rating": 4.2,
+    "Summary": "Adalet nedir sorusundan ideal kente uzanan diyaloglar. Bilginin ve erdemin siyasete rehberlik etmediği yerde, mağaradaki gölgeler hüküm sürer. Felsefe, iyi yaşamın yol haritasıdır."
+  },
+  {
+    "Title": "Meditations",
+    "Author": "Marcus Aurelius",
+    "Category": "Felsefe",
+    "PublishedYear": 180,
+    "Rating": 4.4,
+    "Summary": "Bir imparatorun kendine yazdığı dersler: geçicilik, öz disiplin ve erdem. Stoacılık, dış dünyanın gürültüsünü aklın sükûnetine çevirir. Güç, önce kendini yönetmektir."
+  },
+
+  {
+    "Title": "Sapiens",
+    "Author": "Yuval Noah Harari",
+    "Category": "Tarih",
+    "PublishedYear": 2011,
+    "Rating": 4.6,
+    "Summary": "Homo sapiens’in bilişsel devrimden günümüze uzanan yolculuğu. Mitlerin ve ortak hayallerin, büyük toplulukları nasıl bir arada tuttuğunu gösterir. Gelecek, geçmişi yeniden okumayı gerektirir."
+  },
+  {
+    "Title": "Homo Deus",
+    "Author": "Yuval Noah Harari",
+    "Category": "Tarih",
+    "PublishedYear": 2015,
+    "Rating": 4.4,
+    "Summary": "İnsan sonrasını tartışan bir ufuk denemesi. Biyoteknoloji ve yapay zekânın, anlam ve özgürlük kavramlarını nasıl dönüştürebileceğini irdeler. Tanrısal güç, sorumluluğu da büyütür."
+  },
+  {
+    "Title": "Tüfek, Mikrop ve Çelik",
+    "Author": "Jared Diamond",
+    "Category": "Tarih",
+    "PublishedYear": 1997,
+    "Rating": 4.5,
+    "Summary": "Uygarlıkların kaderini coğrafya ve ekolojinin nasıl şekillendirdiğine dair geniş bir panorama. Teknolojik asimetri, tarihin görünmez kaldıraçlarıyla açıklanır. Determinizm ile olasılık arasındaki denge ustalıkla kurulur."
+  },
+
+  {
+    "Title": "Zamanın Kısa Tarihi",
+    "Author": "Stephen Hawking",
+    "Category": "Bilim",
+    "PublishedYear": 1988,
+    "Rating": 4.4,
+    "Summary": "Evrenin doğuşu, kara delikler ve zamanın okuna dair akıcı bir anlatım. Karmaşık fiziksel kavramlar günlük dile tercüme edilir. Merak, bilimin ilk motorudur."
+  },
+  {
+    "Title": "Bencil Gen",
+    "Author": "Richard Dawkins",
+    "Category": "Bilim",
+    "PublishedYear": 1976,
+    "Rating": 4.3,
+    "Summary": "Evrimi organizmalar değil, genler perspektifinden okuyan çarpıcı bir yaklaşım. İşbirliği ve fedakârlık bile gen düzeyinde açıklanabilir. Bilim, sezgilerimizi zorladığında ilerler."
+  },
+
+  {
+    "Title": "Hızlı ve Yavaş Düşünme",
+    "Author": "Daniel Kahneman",
+    "Category": "Psikoloji",
+    "PublishedYear": 2011,
+    "Rating": 4.5,
+    "Summary": "Zihnimizde iki sistem çalışır: sezgisel hız ve analitik yavaşlık. Önyargılar, kısayollar ve belirsizlik altında karar verme hataları anlaşılır kılınır. Akıllı olmak, sistemleri tanımakla başlar."
+  },
+  {
+    "Title": "İnsanın Anlam Arayışı",
+    "Author": "Viktor E. Frankl",
+    "Category": "Psikoloji",
+    "PublishedYear": 1946,
+    "Rating": 4.7,
+    "Summary": "Toplama kampı deneyiminden damıtılmış bir yaşam felsefesi. Anlam, koşullar değil tutumlar üzerinden kurulur. Acı, insanın özgürlüğünü seçtiği yerdir."
+  },
+
+  {
+    "Title": "Atomik Alışkanlıklar",
+    "Author": "James Clear",
+    "Category": "Kişisel Gelişim",
+    "PublishedYear": 2018,
+    "Rating": 4.6,
+    "Summary": "Küçük iyileştirmelerin bileşik etkisiyle büyük dönüşüm. Kimlik temelli alışkanlık sistemi, davranışı sürdürülebilir kılar. Ortam tasarımı, iradeden daha güçlüdür."
+  },
+  {
+    "Title": "Derin İş",
+    "Author": "Cal Newport",
+    "Category": "Kişisel Gelişim",
+    "PublishedYear": 2016,
+    "Rating": 4.4,
+    "Summary": "Dikkat ekonomisinde odaklanmanın stratejisi. Yüzeysel uğraşları budayıp üretken, anlamlı iş üretmenin yollarını gösterir. Disiplin, özgürlüğün altyapısıdır."
+  },
+  {
+    "Title": "Etkili İnsanların 7 Alışkanlığı",
+    "Author": "Stephen R. Covey",
+    "Category": "Kişisel Gelişim",
+    "PublishedYear": 1989,
+    "Rating": 4.4,
+    "Summary": "İlkelerle yönetilen bir hayat için pratik çerçeve. Etkinlik, karakter ve ilişkiler üçgeninde tutarlılık arar. Alışkanlıklar, eylemi otomatikleştirerek değerleri somutlar."
+  },
+
+  {
+    "Title": "Clean Code",
+    "Author": "Robert C. Martin",
+    "Category": "Yazılım",
+    "PublishedYear": 2008,
+    "Rating": 4.7,
+    "Summary": "Okunabilirlik, test edilebilirlik ve tasarım ilkeleriyle zanaatkârlık. Kodun kokularını tanıyıp küçük adımlarla iyileştirmenin yolları. Temiz kod, ekiplerin ortak dili olur."
+  },
+  {
+    "Title": "The Pragmatic Programmer",
+    "Author": "Andrew Hunt & David Thomas",
+    "Category": "Yazılım",
+    "PublishedYear": 1999,
+    "Rating": 4.6,
+    "Summary": "Pratik zekâ, otomasyon ve öğrenme kültürü etrafında mesleki rehber. Esneklik, geliştiricinin en güçlü aracı olarak çerçevelenir. Kariyer, alışkanlıkların toplamıdır."
+  },
+  {
+    "Title": "Design Patterns",
+    "Author": "GoF",
+    "Category": "Yazılım",
+    "PublishedYear": 1994,
+    "Rating": 4.5,
+    "Summary": "Nesne yönelimli tasarımın kalıpları; tekrar eden sorunlara denenmiş çözümler. Dilden bağımsız düşünmenin etkisi, kod kalitesine doğrudan yansır. İyi isimlendirme, yarım çözümün yarısıdır."
+  },
+
+  {
+    "Title": "Dune",
+    "Author": "Frank Herbert",
+    "Category": "Bilimkurgu",
+    "PublishedYear": 1965,
+    "Rating": 4.6,
+    "Summary": "Arrakis’te güç, kehanet ve ekoloji karşı karşıya gelir. Paul’un yolculuğu, liderliğin bedelini ve vizyonun yalnızlığını gösterir. Çöl, karakterleri arındırır."
+  },
+  {
+    "Title": "Vakıf",
+    "Author": "Isaac Asimov",
+    "Category": "Bilimkurgu",
+    "PublishedYear": 1951,
+    "Rating": 4.5,
+    "Summary": "Psychohistory ile geleceğin akışı hesaplanır; bireylerin yerini kalabalıklar alır. Medeniyetin çöküşüne karşı bilgi depolamak insanlığın sigortasıdır. Mantık, kaderi eğebilir."
+  },
+  {
+    "Title": "Neuromancer",
+    "Author": "William Gibson",
+    "Category": "Bilimkurgu",
+    "PublishedYear": 1984,
+    "Rating": 4.3,
+    "Summary": "Siberuzay, şirketler ve hackerlar arasında karanlık bir dans. Kimlik, beden ve gerçeklik sınırları bulanıklaşır. Gelecek, çoktan aramıza karışmıştır."
+  },
+  {
+    "Title": "Otostopçunun Galaksi Rehberi",
+    "Author": "Douglas Adams",
+    "Category": "Bilimkurgu",
+    "PublishedYear": 1979,
+    "Rating": 4.4,
+    "Summary": "Absürd mizahla evrenin anlam arayışı. 42’nin hafifliği, bürokrasinin ağırlığını taşır. Hayatta kalma kiti: havlu ve mizah."
+  },
+
+  {
+    "Title": "Yüzüklerin Efendisi: Yüzük Kardeşliği",
+    "Author": "J. R. R. Tolkien",
+    "Category": "Fantastik",
+    "PublishedYear": 1954,
+    "Rating": 4.8,
+    "Summary": "Küçük bir hobbitin omuzlarına yüklenen büyük bir görev. Güç yüzüğünün cazibesi, dostluğun ve sadakatin ateşinde sönmeye çalışır. Yolculuk, karakterin heykeltraşıdır."
+  },
+  {
+    "Title": "Hobbit",
+    "Author": "J. R. R. Tolkien",
+    "Category": "Fantastik",
+    "PublishedYear": 1937,
+    "Rating": 4.6,
+    "Summary": "Bilbo’nun konfor alanından maceraya; cesaretin büyümesi. Kurnazlık ve iyi niyet, dev hazinelerden daha kıymetli olur. Dönüş, insanın kendini bulduğu andır."
+  },
+  {
+    "Title": "Harry Potter ve Felsefe Taşı",
+    "Author": "J. K. Rowling",
+    "Category": "Fantastik",
+    "PublishedYear": 1997,
+    "Rating": 4.5,
+    "Summary": "Dostluk, sadakat ve seçimin gücü. Büyücülük dünyasının sıcaklığı, yetimin kalbinde yuva kurar. Karanlıkla mücadele, her yaşta anlamlıdır."
+  },
+  {
+    "Title": "Rüzgârın Adı",
+    "Author": "Patrick Rothfuss",
+    "Category": "Fantastik",
+    "PublishedYear": 2007,
+    "Rating": 4.5,
+    "Summary": "Kvothe’un efsaneleşen hayatını kendi ağzından dinleriz. Müzik, isimler ve bilgi; gücün gerçek kaynaklarıdır. Anlatı, masal ile itiraf arasında salınır."
+  },
+  {
+    "Title": "Sissoylu: Son İmparatorluk",
+    "Author": "Brandon Sanderson",
+    "Category": "Fantastik",
+    "PublishedYear": 2006,
+    "Rating": 4.5,
+    "Summary": "Küllerle kaplı bir dünyada metallerle güçlenen kahramanlar. Tiranlığı yıkmak için zekâ, plan ve fedakârlık gerekir. Dönüşler, okuru ters köşe yapar."
+  },
+
+  {
+    "Title": "Simyacı",
+    "Author": "Paulo Coelho",
+    "Category": "Roman",
+    "PublishedYear": 1988,
+    "Rating": 4.3,
+    "Summary": "Kişisel menkıbenin peşinde bir yolculuk. İşaretleri okuyabilmek, kaderle ortaklık kurmaktır. Hazine, çoğu kez başladığın yerdedir."
+  },
+  {
+    "Title": "Uçurtma Avcısı",
+    "Author": "Khaled Hosseini",
+    "Category": "Roman",
+    "PublishedYear": 2003,
+    "Rating": 4.5,
+    "Summary": "Dostluk, ihanet ve kefaret üçlemi; savaşın gölgesinde büyüyen çocuklar. Suçluluk, dönüş yolunu aydınlatır. Masumiyetin sesi, yıllar sonra bile yankılanır."
+  },
+  {
+    "Title": "Yol",
+    "Author": "Cormac McCarthy",
+    "Category": "Post-Apokaliptik",
+    "PublishedYear": 2006,
+    "Rating": 4.3,
+    "Summary": "Baba-oğulun ıssız dünyada yürüyüşü. Medeniyetin közü sönerken, sevgi küçük bir alevi korur. Dil, kurumuş toprak gibi çıplaktır."
+  },
+
+  {
+    "Title": "Kayıp Kız",
+    "Author": "Gillian Flynn",
+    "Category": "Gerilim",
+    "PublishedYear": 2012,
+    "Rating": 4.2,
+    "Summary": "Evlilik, imaj ve manipülasyon üzerine ters köşelerle ilerleyen bir bilmece. Anlatıcı güvenilir olduğunda bile gerçeğin payı tartışmalıdır. Maskeler yüze yapışır."
+  },
+  {
+    "Title": "Ejderha Dövmeli Kız",
+    "Author": "Stieg Larsson",
+    "Category": "Polisiye",
+    "PublishedYear": 2005,
+    "Rating": 4.3,
+    "Summary": "Gazeteci ve dâhi hacker ikilisi karanlık bir aile sırrını araştırır. İsveç’in huzurlu yüzeyi altındaki şiddet ve güç ilişkileri açığa çıkar. Tempo hiç düşmez."
+  },
+  {
+    "Title": "Baskervillelerin Köpeği",
+    "Author": "Arthur Conan Doyle",
+    "Category": "Polisiye",
+    "PublishedYear": 1902,
+    "Rating": 4.3,
+    "Summary": "Sherlock Holmes, bataklıklarda dolaşan lanetin ardındaki rasyonel izleri takip eder. Doğaüstü görünen olaylar, soğukkanlılıkla çözülen düğümlere dönüşür. Gözlem, insanın en keskin aracı."
+  },
+
+  {
+    "Title": "Veba",
+    "Author": "Albert Camus",
+    "Category": "Roman",
+    "PublishedYear": 1947,
+    "Rating": 4.3,
+    "Summary": "Bir salgın, bireysel hayatların anlamını ve dayanışmanın gücünü sınar. Absürd karşısında etik, eylemle kurulur. Umut, istatistiklerin değil insanların yüzündedir."
+  },
+  {
+    "Title": "Körlük",
+    "Author": "José Saramago",
+    "Category": "Roman",
+    "PublishedYear": 1995,
+    "Rating": 4.4,
+    "Summary": "Şehrin bir anda kör olmasıyla çerçevelenen ahlaki çöküş. Dilin akışı, kaosun ritmine dönüşür. Görmek, bakmaktan fazlasıdır."
+  },
+  {
+    "Title": "Yeraltından Notlar",
+    "Author": "Fyodor Dostoyevski",
+    "Category": "Klasik",
+    "PublishedYear": 1864,
+    "Rating": 4.2,
+    "Summary": "Kendine ve dünyaya öfkeli bir anti-kahramanın iç dökümü. Akıl ile gururun kör noktaları sergilenir. Çatışma, çoğu kez insanın kendiyle olandır."
+  },
+  {
+    "Title": "Dönüşüm",
+    "Author": "Franz Kafka",
+    "Category": "Klasik",
+    "PublishedYear": 1915,
+    "Rating": 4.2,
+    "Summary": "Gregor’un bir sabah böcek olarak uyanışı, yabancılaşmanın en çarpıcı alegorisidir. Aile ve iş, bireyin değerini verimliliğe indirger. İnsanı insan yapan, başkalarının bakışıdır."
+  },
+  {
+    "Title": "Kör Saatçi",
+    "Author": "Richard Dawkins",
+    "Category": "Bilim",
+    "PublishedYear": 1986,
+    "Rating": 4.2,
+    "Summary": "Doğal seçilimin bilinçsiz ama etkili mimarisi. Karmaşıklığın birikimli süreçlerle nasıl ortaya çıktığı açık, ikna edici örneklerle anlatılır. Tasarım, çoğu kez yanılsamadır."
+  },
+  {
+    "Title": "Sonsuzluğun Sonu",
+    "Author": "Isaac Asimov",
+    "Category": "Bilimkurgu",
+    "PublishedYear": 1955,
+    "Rating": 4.3,
+    "Summary": "Zaman yolcuları ufak düzeltmelerle tarihi optimize eder; bedel ise insanlığın yaratıcılığıdır. Kader, riskle beslenir. Güvenli gelecek, kısır gelecektir."
+  },
+  {
+    "Title": "Dört Anlaşma",
+    "Author": "Don Miguel Ruiz",
+    "Category": "Kişisel Gelişim",
+    "PublishedYear": 1997,
+    "Rating": 4.2,
+    "Summary": "Sadelikle sunulan dört ilke: sözünün arkasında dur, kişisel algılama, varsayım yapma, elinden gelenin en iyisini yap. Zihinsel gürültüyü azaltıp özgürlüğe alan açar. Pratik ve kalıcıdır."
+  },
+  {
+    "Title": "Outliers",
+    "Author": "Malcolm Gladwell",
+    "Category": "Psikoloji",
+    "PublishedYear": 2008,
+    "Rating": 4.2,
+    "Summary": "Başarı hikâyelerinin arkasındaki görünmeyen bağlam: kültür, zamanlama ve fırsat. 10.000 saat kuralı kadar çevrenin etkisi de vurgulanır. Başarı, kişisel çabayla sınırlı değildir."
+  },
+  {
+    "Title": "Derin Öğrenme",
+    "Author": "Ian Goodfellow",
+    "Category": "Bilim",
+    "PublishedYear": 2016,
+    "Rating": 4.1,
+    "Summary": "Yapay sinir ağlarının temelleri ve modern yöntemleri. Matematik zemin ile uygulama köprülenir. Zorlu ama yol gösterici bir kaynak."
+  },
+  {
+    "Title": "İkna",
+    "Author": "Robert Cialdini",
+    "Category": "Psikoloji",
+    "PublishedYear": 1984,
+    "Rating": 4.3,
+    "Summary": "Altı ilke: karşılıklılık, kıtlık, otorite, tutarlılık, beğeni ve sosyal kanıt. Günlük hayatta iknanın etik sınırlarını da tartışır. Farkındalık, manipülasyona en iyi panzehirdir."
+  },
+  {
+    "Title": "Zengin Baba Yoksul Baba",
+    "Author": "Robert T. Kiyosaki",
+    "Category": "Finans",
+    "PublishedYear": 1997,
+    "Rating": 4.0,
+    "Summary": "Finansal okuryazarlığın temel kavramları: varlık, pasif, nakit akışı. Zihniyet değişimi, gelirin türünden önce gelir. Basit ama etkisi yüksek dersler."
+  },
+  {
+    "Title": "Principles",
+    "Author": "Ray Dalio",
+    "Category": "İş Dünyası",
+    "PublishedYear": 2017,
+    "Rating": 4.2,
+    "Summary": "Şeffaflık, geri bildirim ve sistematik karar alma üzerine kurulu bir yönetim felsefesi. İlkeler, karmaşık durumlarda pusula işlevi görür. Duygu değil veri konuşur."
+  },
+  {
+    "Title": "Esrarengiz Olay",
+    "Author": "Agatha Christie",
+    "Category": "Polisiye",
+    "PublishedYear": 1934,
+    "Rating": 4.3,
+    "Summary": "Klasik ‘kapalı oda’ atmosferinde kusursuz kurgu. Her karakterin küçük bir sırrı vardır; gerçeğe giden yol, ayrıntıları toplamaktan geçer. Son sayfada taşlar yerine oturur."
+  }
+]

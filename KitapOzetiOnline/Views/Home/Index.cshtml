@@ -1,0 +1,84 @@
+﻿@model IEnumerable<KitapOzetiOnline.Models.Book>
+
+@{
+    ViewData["Title"] = "Bilginin Kapıları - KitapÖzetiOnline";
+
+    var q = (string?)ViewBag.Query ?? "";
+    var category = (string?)ViewBag.Category ?? "";
+    int page = (int)(ViewBag.Page ?? 1);
+    int pageSize = (int)(ViewBag.PageSize ?? 12);
+    int total = (int)(ViewBag.Total ?? Model.Count());
+    int totalPages = (int)Math.Ceiling((decimal)total / Math.Max(1, pageSize));
+
+    var categories = (IEnumerable<string>?)ViewBag.Categories ?? Enumerable.Empty<string>();
+}
+
+<div class="container my-4" id="list">
+
+    <!-- Kategori chip'leri -->
+    <div class="d-flex flex-wrap gap-2 mb-3">
+        <a class="btn btn-chip @(string.IsNullOrEmpty(category) ? "active" : null)"
+           asp-action="Index" asp-route-q="@q" asp-route-category="">
+            Tümü
+        </a>
+
+        @foreach (var c in categories)
+        {
+            <a class="btn btn-chip @(string.Equals(c, category, StringComparison.OrdinalIgnoreCase) ? "active" : null)"
+               asp-action="Index" asp-route-q="@q" asp-route-category="@c">
+                @c
+            </a>
+        }
+    </div>
+
+    <!-- Kart grid -->
+    <div class="row g-3 g-md-4">
+        @foreach (var b in Model)
+        {
+            <div class="col-12 col-sm-6 col-lg-4">
+                @await Html.PartialAsync("_BookCard", b)
+            </div>
+        }
+    </div>
+
+    <!-- Sayfalama -->
+    @if (totalPages > 1)
+    {
+        <nav class="mt-4" aria-label="Sayfalama">
+            <ul class="pagination justify-content-center flex-wrap gap-2">
+                <li class="page-item @(page <= 1 ? "disabled" : null)">
+                    <a class="page-link"
+                       asp-action="Index"
+                       asp-route-q="@q"
+                       asp-route-category="@category"
+                       asp-route-page="@(page - 1)">
+                        Önceki
+                    </a>
+                </li>
+
+                @for (var i = 1; i <= totalPages; i++)
+                {
+                    <li class="page-item @(i == page ? "active" : null)">
+                        <a class="page-link"
+                           asp-action="Index"
+                           asp-route-q="@q"
+                           asp-route-category="@category"
+                           asp-route-page="@i">
+                            @i
+                        </a>
+                    </li>
+                }
+
+                <li class="page-item @(page >= totalPages ? "disabled" : null)">
+                    <a class="page-link"
+                       asp-action="Index"
+                       asp-route-q="@q"
+                       asp-route-category="@category"
+                       asp-route-page="@(page + 1)">
+                        Sonraki
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    }
+</div>

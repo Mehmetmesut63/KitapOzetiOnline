@@ -1,0 +1,141 @@
+﻿@{
+    ViewData["Title"] = "İletişim";
+}
+
+<section class="py-5 bg-light border-bottom">
+    <div class="container">
+        <h1 class="fw-bold mb-2">İletişim</h1>
+        <p class="lead text-muted mb-0">
+            Her türlü öneri, iş birliği ya da geri bildirim için aşağıdaki kanallardan bana ulaşabilirsin.
+        </p>
+    </div>
+</section>
+
+<section class="py-5">
+    <div class="container">
+        <div class="row g-4">
+            <!-- BAĞLANTI KARTLARI -->
+            <div class="col-lg-6">
+                <div class="card shadow-sm border-0 mb-3">
+                    <div class="card-body p-4">
+                        <h2 class="h5 fw-bold mb-3">Doğrudan İletişim</h2>
+
+                        <div class="d-flex align-items-start gap-3 mb-3">
+                            <div class="icon-pill bg-primary-subtle text-primary">
+                                <i class="bi bi-envelope"></i>
+                            </div>
+                            <div>
+                                <div class="fw-semibold">E-posta</div>
+                                <a class="link-primary" href="mailto:mesutkurt914@gmail.com">mesutkurt914@gmail.com</a>
+                                <div class="small text-muted">En hızlı yanıtı burada veririm.</div>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-start gap-3 mb-3">
+                            <div class="icon-pill bg-primary-subtle text-primary">
+                                <i class="bi bi-instagram"></i>
+                            </div>
+                            <div>
+                                <a class="link-primary"
+                                   href="https://instagram.com/mehmetmesutkrt"
+                                   target="_blank" rel="noopener">
+                                    @@mehmetmesutkrt
+                                </a>
+
+                                <div class="small text-muted">DM’lere de göz atıyorum.</div>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-start gap-3">
+                            <div class="icon-pill bg-primary-subtle text-primary">
+                                <i class="bi bi-linkedin"></i>
+                            </div>
+                            <div>
+                                <div class="fw-semibold">LinkedIn</div>
+                                <a class="link-primary" href="https://www.linkedin.com/in/mehmet-mesut-kurt-275775251/" target="_blank" rel="noopener">
+                                    linkedin.com/in/mehmet-mesut-kurt-275775251
+                                </a>
+                                <div class="small text-muted">Profesyonel iletişim ve iş birlikleri için.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card shadow-sm border-0">
+                    <div class="card-body p-4">
+                        <h2 class="h6 fw-bold mb-2">Sık Sorulanlar</h2>
+                        <div class="mb-3">
+                            <div class="fw-semibold">Ne kadar sürede dönüş yapıyorsun?</div>
+                            <div class="text-muted">Genellikle 24 saat içinde yanıtlıyorum.</div>
+                        </div>
+                        <div class="mb-3">
+                            <div class="fw-semibold">İş birliği ve öneriler?</div>
+                            <div class="text-muted">E-posta veya LinkedIn üzerinden başlığını net yazarak gönderebilirsin.</div>
+                        </div>
+                        <div>
+                            <div class="fw-semibold">Veri gizliliği?</div>
+                            <div class="text-muted">
+                                Mesajların yalnızca talebini karşılamak için kullanılır. Detaylar için
+                                <a asp-controller="Home" asp-action="Privacy">Gizlilik</a> sayfasına bakabilirsin.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MESAJ FORMU (opsiyonel) -->
+            <div class="col-lg-6">
+                <div class="card shadow-sm border-0">
+                    <div class="card-body p-4">
+                        <h2 class="h5 fw-bold mb-3">Hızlı Mesaj</h2>
+
+                        <!-- Sunucu tarafı işlem yoksa mailto kullanabiliriz -->
+                        <form method="post" action="mailto:mesutkurt914@gmail.com" enctype="text/plain">
+                            <div class="mb-3">
+                                <label class="form-label">Ad Soyad</label>
+                                <input type="text" name="AdSoyad" class="form-control" required />
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">E-posta</label>
+                                <input type="email" name="Eposta" class="form-control" required />
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Konu</label>
+                                <input type="text" name="Konu" class="form-control" />
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Mesajın</label>
+                                <textarea name="Mesaj" rows="6" class="form-control" required></textarea>
+                            </div>
+                            <div class="d-grid d-sm-flex gap-2">
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="bi bi-send me-1"></i> Gönder
+                                </button>
+                                <a href="mailto:mesutkurt914@gmail.com" class="btn btn-outline-primary">
+                                    <i class="bi bi-envelope me-1"></i> E-posta ile yaz
+                                </a>
+                            </div>
+                            <div class="form-text mt-2">
+                                * “Gönder” butonu, cihazındaki e-posta uygulaması ile bir taslak oluşturur.
+                            </div>
+                        </form>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Styles {
+    <style>
+        .icon-pill {
+            width: 40px;
+            height: 40px;
+            border-radius: 999px;
+            display: grid;
+            place-items: center;
+            font-size: 1.1rem;
+        }
+    </style>
+}

@@ -1,0 +1,73 @@
+﻿@model KitapOzetiOnline.Models.Book
+@{
+    ViewData["Title"] = Model.Title;
+
+    // Geri fallback (query'ler korunur)
+    var backUrl = Url.Action("Index", "Books", new
+    {
+        q = Context.Request.Query["q"],
+        cat = Context.Request.Query["cat"],
+        page = Context.Request.Query["page"]
+    });
+}
+
+<div class="container my-4">
+
+    <a href="javascript:void(0)"
+       class="back-link d-inline-flex align-items-center gap-2 mb-3"
+       onclick="if (history.length > 1) { history.back(); } else { window.location.href='@backUrl'; }">
+        <i class="bi bi-arrow-left"></i> Geri
+    </a>
+
+    <div class="row g-4 align-items-start">
+        <!-- KAPAK -->
+        <div class="col-12 col-md-4">
+            <div class="cover-wrap mx-auto">
+                @if (!string.IsNullOrWhiteSpace(Model.CoverUrl))
+                {
+                    <!-- Gerçek kapak resmi -->
+                    <img class="cover-img real"
+                         src="@Model.CoverUrl"
+                         alt="@Model.Title kapak" />
+                }
+                else
+                {
+                    <!-- Fake/çizim kapak -->
+                    <div class="cover-fake">
+                        <div class="band"></div>
+                        <div class="inner p-3">
+                            <div class="title">@Model.Title</div>
+                            <div class="author text-muted">@Model.Author</div>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+
+        <!-- BİLGİLER -->
+        <div class="col-12 col-md-8">
+            <h1 class="h2 fw-semibold mb-2">@Model.Title</h1>
+
+            <div class="text-muted mb-3">
+                @Model.Author
+                @if (Model.PublishedYear > 0)
+                {
+                    <span class="mx-2">•</span>
+                
+                    <span>@Model.PublishedYear</span>
+                }
+            </div>
+
+            @if (!string.IsNullOrWhiteSpace(Model.Category))
+            {
+                <span class="badge rounded-pill bg-secondary-subtle text-secondary-emphasis px-3 py-2 mb-3">
+                    @Model.Category
+                </span>
+            }
+
+            <article class="lead" style="white-space: pre-line;">
+                @Model.Summary
+            </article>
+        </div>
+    </div>
+</div>
